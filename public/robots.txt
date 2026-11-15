@@ -1,0 +1,6 @@
+# Pension Mylos — everything may be crawled. Conversion pages (/thanks/,
+# /booking-confirmed/) carry a noindex meta tag and are left out of the sitemap.
+User-agent: *
+Allow: /
+
+Sitemap: https://pensionmylos.com/sitemap-index.xml
