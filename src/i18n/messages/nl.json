@@ -223,15 +223,19 @@
     "items": [
       {
         "q": "Is Pension Mylos een hotel?",
-        "a": "Pension Mylos is een klein familiehotel, wat in Griekenland een pension heet: vijf kamers met panoramisch zeezicht, sinds de jaren 80 gerund door dezelfde familie. Je hebt het comfort van een hotel in Agios Nikolaos — airconditioning, koelkast, tv, gratis wifi en een eigen balkon — met een persoonlijk welkom in plaats van een receptie."
+        "a": "Pension Mylos is een klein familiehotel, wat in Griekenland een pension heet: vijf kamers met panoramisch zeezicht, sinds de jaren 80 gerund door dezelfde familie. Je hebt het comfort van een hotel in Agios Nikolaos — eigen badkamer, airconditioning, koelkast, flatscreen-tv, gratis wifi en een eigen balkon — met een persoonlijk welkom in plaats van een receptie."
       },
       {
         "q": "Hoe laat zijn check-in en check-out?",
         "a": "Inchecken kan vanaf 14:00 uur, uitchecken tot 12:00 uur. Geef bij het boeken je aankomsttijd door, dan staan we klaar om je te ontvangen; latere aankomst is in overleg mogelijk."
       },
       {
+        "q": "Is er ontbijt?",
+        "a": "Ja. Ontbijt kan in het pension worden geregeld, en we hebben ook een afspraak met een strandrestaurant op een minuut afstand, waar onze gasten tegen een gereduceerd tarief ontbijten."
+      },
+      {
         "q": "Is er parkeergelegenheid?",
-        "a": "We hebben geen eigen parkeerplaats, maar bij de haven van Agios Nikolaos, drie minuten lopen, is een groot gratis parkeerterrein, en in de straten in de buurt kun je ook parkeren."
+        "a": "Ja. Parkeren is gratis in de openbare straten rond het pension, en bij de haven van Agios Nikolaos, drie minuten lopen, is een groot gratis parkeerterrein."
       },
       {
         "q": "Hoe ver is het strand?",

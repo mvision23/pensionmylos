@@ -223,15 +223,19 @@
     "items": [
       {
         "q": "Pension Mylos est-elle un hôtel ?",
-        "a": "Pension Mylos est un petit hôtel familial, ce qu’on appelle en Grèce une pension : cinq chambres avec vue panoramique sur la mer, tenues par la même famille depuis les années 80. Vous avez le confort d’un hôtel à Agios Nikolaos — climatisation, réfrigérateur, télévision, Wi‑Fi gratuit et balcon privé — avec un accueil personnel plutôt qu’une réception."
+        "a": "Pension Mylos est un petit hôtel familial, ce qu’on appelle en Grèce une pension : cinq chambres avec vue panoramique sur la mer, tenues par la même famille depuis les années 80. Vous avez le confort d’un hôtel à Agios Nikolaos — salle de bain privée, climatisation, réfrigérateur, téléviseur à écran plat, Wi‑Fi gratuit et balcon privé — avec un accueil personnel plutôt qu’une réception."
       },
       {
         "q": "À quelle heure sont l’arrivée et le départ ?",
         "a": "L’arrivée se fait à partir de 14 h et le départ jusqu’à 12 h. Indiquez-nous votre heure d’arrivée lors de la réservation et nous serons là pour vous accueillir ; les arrivées tardives sont possibles sur accord préalable."
       },
       {
+        "q": "Le petit-déjeuner est-il possible ?",
+        "a": "Oui. Le petit-déjeuner peut être organisé à la pension, et nous avons aussi un accord avec un restaurant de plage à une minute, où nos hôtes prennent leur petit-déjeuner à tarif réduit."
+      },
+      {
         "q": "Y a-t-il un parking ?",
-        "a": "Nous n’avons pas de parking privé, mais le port d’Agios Nikolaos, à trois minutes à pied, dispose d’un grand parking gratuit, et l’on peut aussi se garer dans les rues voisines."
+        "a": "Oui. Le stationnement est gratuit dans les rues publiques autour de la pension, et le port d’Agios Nikolaos, à trois minutes à pied, dispose d’un grand parking gratuit."
       },
       {
         "q": "À quelle distance est la plage ?",

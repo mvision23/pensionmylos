@@ -223,15 +223,19 @@
     "items": [
       {
         "q": "Is Pension Mylos a hotel?",
-        "a": "Pension Mylos is a small family-run hotel, what in Greece is called a pension: five rooms with panoramic sea views, run by the same family since the 1980s. You get the comforts of a hotel in Agios Nikolaos — air conditioning, fridge, TV, free Wi‑Fi and a private balcony — with a personal welcome instead of a reception desk."
+        "a": "Pension Mylos is a small family-run hotel, what in Greece is called a pension: five rooms with panoramic sea views, run by the same family since the 1980s. You get the comforts of a hotel in Agios Nikolaos — private bathroom, air conditioning, fridge, flat-screen TV, free Wi‑Fi and a private balcony — with a personal welcome instead of a reception desk."
       },
       {
         "q": "What time are check-in and check-out?",
         "a": "Check-in is from 14:00 and check-out until 12:00. Tell us your arrival time when you book and we will be there to welcome you; later arrivals are possible by arrangement."
       },
       {
+        "q": "Is breakfast available?",
+        "a": "Yes. Breakfast can be arranged at the pension, and we also have an arrangement with a beach restaurant a minute away where our guests have breakfast at a discounted rate."
+      },
+      {
         "q": "Is there parking?",
-        "a": "There is no private car park, but the port of Agios Nikolaos, three minutes on foot, has a large free parking area, and there is street parking nearby."
+        "a": "Yes. Parking is free on the public streets around the pension, and the port of Agios Nikolaos, three minutes on foot, has a large free car park."
       },
       {
         "q": "How far is the beach?",

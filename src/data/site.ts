@@ -11,7 +11,18 @@ export const site = {
   numberOfRooms: 5,
   checkinTime: '14:00',
   checkoutTime: '12:00',
-  amenities: ['Sea view', 'Private balcony', 'Air conditioning', 'Free Wi-Fi', 'Refrigerator', 'Television', 'Beach nearby'],
+  amenities: [
+    'Sea view',
+    'Private balcony',
+    'Private bathroom',
+    'Air conditioning',
+    'Free Wi-Fi',
+    'Refrigerator',
+    'Flat-screen TV',
+    'Breakfast available on request',
+    'Free parking nearby',
+    'Beach nearby',
+  ],
   mapEmbed:
     'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3260.632299986605!2d25.716328428516587!3d35.19071609866514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x6f2a4d10abee6e2b!2sPension+Mylos!5e0!3m2!1sen!2sgr!4v1395611348027',
   social: {
