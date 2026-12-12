@@ -38,6 +38,8 @@ Une petite baie avec une plage, tout près du centre, entourée de cafés et de 
 
 C’est notre secteur, nous le connaissons donc bien. La pension se trouve rue Sarolidi, dans le quartier de Mylos, au bord de la mer et avec une vue dégagée sur la baie de Mirabello. D’ici, la plage de Kitroplatia est à 1 minute (100 m), le port à 3 minutes (200 m), le lac Voulismeni à 6 minutes (450 m) et le centre à 9 minutes (600 m).
 
+Si un petit hôtel familial dans ce quartier vous convient, vous pouvez [voir nos chambres et nos tarifs](/fr/reservations/) et réserver directement auprès de nous.
+
 **Avantages :** vous êtes tout près de la plage, des restaurants et des cafés, sans les avoir sous la fenêtre. Depuis les balcons qui donnent sur la baie, on voit le soleil se lever sur la mer.
 
 **Inconvénients :** si vous cherchez une longue plage de sable à votre porte, Ammoudi et Almirós sont plus loin (18 et 26 minutes à pied). Et si vous avez envie de sortir tard, vous aurez une petite marche au retour depuis les secteurs de bars.

@@ -38,6 +38,8 @@ Una piccola baia con spiaggia, vicinissima al centro, circondata da caffetterie 
 
 È la nostra zona, quindi la conosciamo bene. La pensione si trova in via Sarolidi, nella zona di Mylos, sul mare e con vista aperta sul golfo di Mirabello. Da qui la spiaggia di Kitroplatia è a 1 minuto (100 m), il porto a 3 minuti (200 m), il lago Voulismeni a 6 minuti (450 m) e il centro a 9 minuti (600 m).
 
+Se un piccolo hotel familiare in questa zona è quello che cercate, potete [vedere le nostre camere e i prezzi](/it/reservations/) e prenotare direttamente con noi.
+
 **Pro:** sei molto vicino alla spiaggia, ai ristoranti e ai caffè, ma senza averli sotto la finestra. Dai balconi che guardano il golfo si vede l'alba sul mare.
 
 **Contro:** se cerchi una lunga spiaggia di sabbia davanti alla porta, Ammoudi e Almirós sono più lontane (18 e 26 minuti a piedi). E se ti va di uscire fino a tardi, avrai una breve passeggiata di ritorno dalle zone dei bar.

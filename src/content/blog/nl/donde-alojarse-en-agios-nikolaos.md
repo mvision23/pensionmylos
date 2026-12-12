@@ -38,6 +38,8 @@ Een kleine baai met strand, heel dicht bij het centrum, omringd door cafés en t
 
 Dit is onze wijk, dus die kennen we goed. De pension ligt in de Sarolidi-straat, in de wijk Mylos, aan de zee en met vrij uitzicht op de baai van Mirabello. Vanaf hier ligt het strand van Kitroplatia op 1 minuut (100 m), de haven op 3 minuten (200 m), het Voulismeni-meer op 6 minuten (450 m) en het centrum op 9 minuten (600 m).
 
+Past een klein familiehotel in deze buurt bij je, dan kun je [onze kamers en prijzen bekijken](/nl/reservations/) en rechtstreeks bij ons boeken.
+
 **Voordelen:** je zit heel dicht bij het strand, de restaurants en de cafés, maar niet recht onder je raam. Vanaf de balkons met uitzicht op de baai zie je de zon boven de zee opkomen.
 
 **Nadelen:** zoek je een lang zandstrand voor de deur, dan liggen Ammoudi en Almirós verder weg (18 en 26 minuten lopen). En heb je zin om tot laat uit te gaan, dan heb je een kleine wandeling terug vanuit de uitgaansgebieden.

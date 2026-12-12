@@ -38,6 +38,8 @@ Eine kleine Bucht mit Strand, ganz nah am Zentrum, umgeben von Cafés und tradit
 
 Das ist unser Viertel, wir kennen es also gut. Die Pension liegt in der Sarolidi-Straße, in der Gegend von Mylos, am Meer und mit offenem Blick auf die Mirabello-Bucht. Von hier aus ist der Strand von Kitroplatia 1 Minute entfernt (100 m), der Hafen 3 Minuten (200 m), der Voulismeni-See 6 Minuten (450 m) und das Zentrum 9 Minuten (600 m).
 
+Wenn ein kleines Familienhotel in dieser Gegend zu Ihnen passt, können Sie [unsere Zimmer und Preise ansehen](/de/reservations/) und direkt bei uns buchen.
+
 **Dafür spricht:** Sie sind ganz nah am Strand, an den Restaurants und den Cafés, ohne sie direkt unter dem Fenster zu haben. Von den Balkonen zur Bucht hin sieht man die Sonne über dem Meer aufgehen.
 
 **Dagegen spricht:** Wenn Sie einen langen Sandstrand direkt vor der Tür suchen, liegen Ammoudi und Almirós weiter entfernt (18 und 26 Minuten zu Fuß). Und wenn Sie bis spät ausgehen möchten, haben Sie von den Bargegenden aus einen kleinen Rückweg.

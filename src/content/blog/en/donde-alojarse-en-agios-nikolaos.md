@@ -38,6 +38,8 @@ A small bay with a beach, very close to the centre, surrounded by cafés and tra
 
 This is our area, so we know it well. The pension is on Sarolidi Street, in the Mylos area, by the sea and with open views over Mirabello Bay. From here, Kitroplatia beach is 1 minute away (100 m), the harbour 3 minutes (200 m), Lake Voulismeni 6 minutes (450 m) and the centre 9 minutes (600 m).
 
+If a small family hotel in this area suits you, you can [see our rooms and prices](/reservations/) and book directly with us.
+
 **Pros:** you are very close to the beach, the restaurants and the cafés, but without having them under your window. From the balconies facing the bay you can watch the sun rise over the sea.
 
 **Cons:** if what you are looking for is a long sandy beach at the door, Ammoudi and Almirós are further away (18 and 26 minutes on foot). And if you like to stay out late, you will have a short walk back from the areas with bars.

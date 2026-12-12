@@ -1,7 +1,7 @@
 {
   "meta": {
-    "siteTitle": "Pension Mylos — Cazare cu mic dejun în Agios Nikolaos, Creta",
-    "siteDescription": "Mică pensiune de familie deasupra golfului Mirabello, în Agios Nikolaos, Creta. Priveliști panoramice, ospitalitate cretană și plaja la un minut de ușă.",
+    "siteTitle": "Pension Mylos — Mic hotel de familie și B&B în Agios Nikolaos, Creta",
+    "siteDescription": "Pension Mylos este un mic hotel de familie cu cinci camere deasupra golfului Mirabello, în Agios Nikolaos, Creta. Vedere panoramică la mare, ospitalitate cretană și plaja la un minut de ușă. Rezervă direct.",
     "address": "24 Sarolidi Str., Agios Nikolaos, Creta, Grecia"
   },
   "nav": {
@@ -90,6 +90,7 @@
     "hostAlt": "Gazda ta la Pension Mylos",
     "heading": "Bun venit în <em>casa ta</em> departe de casă",
     "text": "Suntem o mică afacere de familie, care funcționează încă din anii '80 și oferă călătorilor din toată lumea un refugiu în care se pot simți ca acasă. Trăiește adevărata ospitalitate cretană și bucură-te de liniștea cadrului nostru primitor, a dotărilor curate și a atenției noastre personale. Confortul și odihna ta sunt treaba noastră… Tu doar bucură-te!",
+    "hotelLine": "Pension Mylos este un mic hotel de familie în sensul propriu: cinci camere, aceeași familie la ușă din anii ’80 și confortul pe care îl aștepți de la un hotel în Agios Nikolaos — aer condiționat, frigider, Wi‑Fi gratuit și balcon privat deasupra mării.",
     "roomsTitle": "Camere cu priveliște",
     "roomsCta": "Vezi camerele și prețurile"
   },
@@ -136,6 +137,7 @@
   "location": {
     "heading": "<em>Locația</em> noastră de vis",
     "text": "Pension Mylos înseamnă, înainte de toate, priveliști panoramice spre golful Mirabello. Suntem într-un loc perfect: foarte aproape de plajă, de restaurante și de cafenele, dar în același timp nu prea aproape, așa că ai liniște deplină toată ziua. Agios Nikolaos are apă de mare foarte curată, multe plaje frumoase și este baza ideală pentru excursii de o zi în toată prefectura Lasithi.",
+    "hotelLine": "Puține hoteluri din Agios Nikolaos sunt atât de aproape de apă și totodată atât de departe de zgomot: o stradă liniștită deasupra golfului Mirabello, la un minut de plaja Kitroplatia.",
     "mapTitle": "Pension Mylos pe Google Maps",
     "openMaps": "Deschide în Google Maps",
     "fromDoor": "De la ușa noastră, 24 Sarolidi Str.",
@@ -216,6 +218,35 @@
       }
     ]
   },
+  "faq": {
+    "heading": "Întrebări <em>și răspunsuri</em>",
+    "items": [
+      {
+        "q": "Pension Mylos este un hotel?",
+        "a": "Pension Mylos este un mic hotel de familie, ceea ce în Grecia se numește pensiune: cinci camere cu vedere panoramică la mare, administrate de aceeași familie din anii ’80. Ai confortul unui hotel în Agios Nikolaos — aer condiționat, frigider, televizor, Wi‑Fi gratuit și balcon privat — cu o primire personală în loc de recepție."
+      },
+      {
+        "q": "Care sunt orele de check-in și check-out?",
+        "a": "Check-in de la 14:00 și check-out până la 12:00. Spune-ne ora sosirii când rezervi și vom fi acolo să te întâmpinăm; sosirile mai târzii sunt posibile prin înțelegere prealabilă."
+      },
+      {
+        "q": "Există parcare?",
+        "a": "Nu avem parcare privată, dar portul din Agios Nikolaos, la trei minute de mers pe jos, are o parcare mare gratuită, iar pe străzile din apropiere se poate parca de asemenea."
+      },
+      {
+        "q": "Cât de departe este plaja?",
+        "a": "Plaja Kitroplatia este la 100 m, un minut de mers pe jos. Plaja Ámmos este la 650 m, Ammoudi la 1,2 km și Almirós la 2,1 km. Centrul orașului și lacul Voulismeni sunt la mai puțin de zece minute de mers pe jos."
+      },
+      {
+        "q": "Cum ajung de la aeroportul din Heraklion?",
+        "a": "Aeroportul din Heraklion este la 62 km, circa 50 de minute cu mașina sau taxiul pe drumul național. Autobuze publice circulă de mai multe ori pe zi din zona aeroportului spre Agios Nikolaos; autogara este la câteva minute de mers pe jos de pensiune."
+      },
+      {
+        "q": "Cum rezerv și plătesc?",
+        "a": "Rezervi direct la noi pe acest site: alegi datele, camera și plătești un avans cu cardul pe o pagină de plată securizată. Restul se plătește la pensiune. Primești imediat confirmarea cu numărul rezervării."
+      }
+    ]
+  },
   "book": {
     "heading": "Rezervă-ți <em>sejurul</em>",
     "text": "Alege datele ca să vezi ce camere sunt libere. Rezervi direct de la familie, prin pagina noastră de rezervări securizată.",
@@ -243,8 +274,8 @@
     "empty": "Încă nu există articole în această limbă.",
     "back": "Blog",
     "updated": "Actualizat",
-    "ctaTitle": "Stai la noi, în Agios Nikolaos",
-    "ctaText": "Camere cu vedere panoramică spre golful Mirabello.",
+    "ctaTitle": "Stai la noi în Agios Nikolaos",
+    "ctaText": "Un mic hotel de familie cu vedere panoramică la golful Mirabello.",
     "cta": "Vezi disponibilitatea",
     "moreHeading": "Mai multe din <em>blog</em>",
     "rssTitle": "Blogul Pension Mylos",
@@ -299,8 +330,8 @@
     "close": "Închide"
   },
   "reservations": {
-    "title": "Rezervări",
-    "description": "Verifică disponibilitatea și rezervă-ți camera la Pension Mylos, Agios Nikolaos, direct de la familie.",
+    "title": "Rezervare directă",
+    "description": "Rezervă camera la Pension Mylos, un mic hotel de familie din Agios Nikolaos, Creta, direct la familie: disponibilitate în timp real, avans securizat cu cardul, fără comisioane.",
     "heading": "Rezervă-ți <em>sejurul</em>",
     "intro": "Alegeți mai jos datele și camera. Rezervați direct la familie și plătiți în siguranță cu cardul, totul pe această pagină.",
     "roomsTitle": "Camerele noastre",

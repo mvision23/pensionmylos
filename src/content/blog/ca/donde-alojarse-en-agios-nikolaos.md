@@ -38,6 +38,8 @@ Una petita badia amb platja, molt a prop del centre, envoltada de cafeteries i t
 
 És la nostra zona, així que la coneixem bé. La pensió és al carrer Sarolidi, a la zona de Mylos, vora el mar i amb vistes obertes al golf de Mirabello. Des d'aquí, la platja de Kitroplatia queda a 1 minut (100 m), el port a 3 minuts (200 m), el llac Voulismeni a 6 minuts (450 m) i el centre a 9 minuts (600 m).
 
+Si t’encaixa un petit hotel familiar en aquesta zona, pots [veure les nostres habitacions i preus](/ca/reservations/) i reservar directament amb nosaltres.
+
 **A favor:** estàs molt a prop de la platja, dels restaurants i de les cafeteries, però sense tenir-los sota la finestra. Des dels balcons que donen al golf es veu l'alba sobre el mar.
 
 **En contra:** si el que busques és una platja llarga de sorra a la porta, Ammoudi i Almirós queden més lluny (18 i 26 minuts a peu). I si tens ganes de sortir fins tard, tindràs un petit passeig de tornada des de les zones de bars.

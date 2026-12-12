@@ -1,7 +1,7 @@
 {
   "meta": {
-    "siteTitle": "Pension Mylos — Bed & breakfast ad Agios Nikolaos, Creta",
-    "siteDescription": "Piccola pensione a conduzione familiare sul golfo di Mirabello, ad Agios Nikolaos, Creta. Vista mare panoramica, vera ospitalità cretese e spiaggia a un minuto.",
+    "siteTitle": "Pension Mylos — Piccolo hotel a gestione familiare e B&B ad Agios Nikolaos, Creta",
+    "siteDescription": "Pension Mylos è un piccolo hotel a gestione familiare con cinque camere sopra la baia di Mirabello, ad Agios Nikolaos, Creta. Vista panoramica sul mare, ospitalità cretese e la spiaggia a un minuto. Prenotazione diretta.",
     "address": "24 Sarolidi Str., Agios Nikolaos, Creta, Grecia"
   },
   "nav": {
@@ -90,6 +90,7 @@
     "hostAlt": "Chi ti accoglie a Pension Mylos",
     "heading": "Ti diamo il benvenuto nella <em>tua casa</em> lontano da casa",
     "text": "Siamo una piccola attività di famiglia, attiva dagli anni Ottanta, che offre ai viaggiatori di tutto il mondo un rifugio dove sentirsi a casa. Vivi la vera ospitalità cretese e assapora la tranquillità del nostro ambiente accogliente, dei nostri spazi puliti e di un’assistenza personale e cordiale. Al tuo comfort e al tuo relax pensiamo noi… Tu goditi la vacanza!",
+    "hotelLine": "Pension Mylos è un piccolo hotel familiare nel senso più vero: cinque camere, la stessa famiglia alla porta dagli anni 80 e i comfort che ci si aspetta da un hotel ad Agios Nikolaos — aria condizionata, frigorifero, Wi‑Fi gratuito e balcone privato sul mare.",
     "roomsTitle": "Camere con vista",
     "roomsCta": "Scopri camere e prezzi"
   },
@@ -136,6 +137,7 @@
   "location": {
     "heading": "La nostra <em>posizione</em> da sogno",
     "text": "Pension Mylos è fatta di viste panoramiche sul golfo di Mirabello. Siamo nel punto perfetto: molto vicini alla spiaggia, ai ristoranti e ai caffè, ma allo stesso tempo non troppo, così c’è una tranquillità totale per tutto il giorno. Agios Nikolaos ha un mare pulitissimo, tante belle spiagge ed è la base ideale per gite in giornata in tutta la prefettura di Lasithi.",
+    "hotelLine": "Pochi hotel ad Agios Nikolaos sono così vicini all’acqua e allo stesso tempo così lontani dal rumore: una via tranquilla sopra la baia di Mirabello, a un minuto dalla spiaggia di Kitroplatia.",
     "mapTitle": "Pension Mylos su Google Maps",
     "openMaps": "Apri in Google Maps",
     "fromDoor": "Dalla nostra porta, 24 Sarolidi Str.",
@@ -216,6 +218,35 @@
       }
     ]
   },
+  "faq": {
+    "heading": "Domande <em>e risposte</em>",
+    "items": [
+      {
+        "q": "Pension Mylos è un hotel?",
+        "a": "Pension Mylos è un piccolo hotel a gestione familiare, quello che in Grecia si chiama pensione: cinque camere con vista panoramica sul mare, gestite dalla stessa famiglia dagli anni 80. Avete i comfort di un hotel ad Agios Nikolaos — aria condizionata, frigorifero, TV, Wi‑Fi gratuito e balcone privato — con un’accoglienza personale al posto della reception."
+      },
+      {
+        "q": "A che ora sono il check-in e il check-out?",
+        "a": "Il check-in è dalle 14:00 e il check-out fino alle 12:00. Indicateci l’orario di arrivo al momento della prenotazione e saremo lì ad accogliervi; gli arrivi più tardi sono possibili su accordo."
+      },
+      {
+        "q": "C’è un parcheggio?",
+        "a": "Non abbiamo un parcheggio privato, ma il porto di Agios Nikolaos, a tre minuti a piedi, ha un grande parcheggio gratuito, e si può parcheggiare anche nelle vie vicine."
+      },
+      {
+        "q": "Quanto è lontana la spiaggia?",
+        "a": "La spiaggia di Kitroplatia è a 100 m, un minuto a piedi. La spiaggia di Ámmos è a 650 m, Ammoudi a 1,2 km e Almirós a 2,1 km. Il centro e il lago Voulismeni sono a meno di dieci minuti a piedi."
+      },
+      {
+        "q": "Come si arriva dall’aeroporto di Heraklion?",
+        "a": "L’aeroporto di Heraklion è a 62 km, circa 50 minuti in auto o taxi lungo la strada nazionale. Gli autobus pubblici collegano la zona dell’aeroporto ad Agios Nikolaos più volte al giorno; la stazione degli autobus è a pochi passi dalla pensione."
+      },
+      {
+        "q": "Come si prenota e si paga?",
+        "a": "Prenotate direttamente con noi su questo sito: scegliete le date, la camera e pagate una caparra con carta su una pagina di pagamento sicura. Il resto si paga in pensione. Ricevete subito la conferma con il numero di prenotazione."
+      }
+    ]
+  },
   "book": {
     "heading": "Prenota il tuo <em>soggiorno</em>",
     "text": "Scegli le date per vedere quali camere sono libere. Prenoti direttamente con la famiglia, tramite la nostra pagina di prenotazione sicura.",
@@ -243,8 +274,8 @@
     "empty": "Ancora nessun articolo in questa lingua.",
     "back": "Blog",
     "updated": "Aggiornato",
-    "ctaTitle": "Soggiorna da noi ad Agios Nikolaos",
-    "ctaText": "Camere con vista panoramica sul golfo di Mirabello.",
+    "ctaTitle": "Soggiornate con noi ad Agios Nikolaos",
+    "ctaText": "Un piccolo hotel familiare con vista panoramica sulla baia di Mirabello.",
     "cta": "Verifica disponibilità",
     "moreHeading": "Altro dal nostro <em>blog</em>",
     "rssTitle": "Blog di Pension Mylos",
@@ -299,8 +330,8 @@
     "close": "Chiudi"
   },
   "reservations": {
-    "title": "Prenotazioni",
-    "description": "Verifica la disponibilità e prenota la tua camera a Pension Mylos, Agios Nikolaos, direttamente con la famiglia.",
+    "title": "Prenotazione diretta",
+    "description": "Prenotate la vostra camera a Pension Mylos, piccolo hotel familiare ad Agios Nikolaos, Creta, direttamente con la famiglia: disponibilità in tempo reale, caparra sicura con carta, nessuna commissione.",
     "heading": "Prenota il tuo <em>soggiorno</em>",
     "intro": "Scegli le date e la camera qui sotto. Prenoti direttamente con la famiglia e paghi con carta in modo sicuro, tutto in questa pagina.",
     "roomsTitle": "Le nostre camere",

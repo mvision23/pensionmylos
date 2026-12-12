@@ -38,6 +38,8 @@ Una pequeña bahía con playa, muy cerca del centro, rodeada de cafeterías y ta
 
 Es nuestra zona, así que la conocemos bien. La pensión está en la calle Sarolidi, en la zona de Mylos, junto al mar y con vistas abiertas a la bahía de Mirabello. Desde aquí, la playa de Kitroplatia queda a 1 minuto (100 m), el puerto a 3 minutos (200 m), el lago Voulismeni a 6 minutos (450 m) y el centro a 9 minutos (600 m).
 
+Si te encaja un pequeño hotel familiar en esta zona, puedes [ver nuestras habitaciones y precios](/es/reservations/) y reservar directamente con nosotros.
+
 **A favor:** estás muy cerca de la playa, de los restaurantes y de las cafeterías, pero sin tenerlos debajo de la ventana. Desde los balcones que miran a la bahía se ve amanecer sobre el mar.
 
 **En contra:** si lo que buscas es una playa larga de arena a la puerta, Ammoudi y Almirós quedan más lejos (18 y 26 minutos a pie). Y si te apetece salir hasta tarde, tendrás un pequeño paseo de vuelta desde las zonas de bares.

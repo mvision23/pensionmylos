@@ -38,6 +38,8 @@ O mică baie cu plajă, foarte aproape de centru, înconjurată de cafenele și 
 
 Este zona noastră, așa că o cunoaștem bine. Pensiunea se află pe strada Sarolidi, în zona Mylos, lângă mare și cu priveliște deschisă spre golful Mirabello. De aici, plaja Kitroplatia se află la 1 minut (100 m), portul la 3 minute (200 m), lacul Voulismeni la 6 minute (450 m), iar centrul la 9 minute (600 m).
 
+Dacă un mic hotel de familie în această zonă ți se potrivește, poți [vedea camerele și prețurile noastre](/ro/reservations/) și rezerva direct la noi.
+
 **Avantaje:** ești foarte aproape de plajă, de restaurante și de cafenele, dar fără să le ai sub fereastră. De pe balcoanele care dau spre golf se vede răsăritul peste mare.
 
 **Dezavantaje:** dacă ceea ce cauți este o plajă lungă de nisip la ușă, Ammoudi și Almirós sunt mai departe (18 și 26 de minute pe jos). Iar dacă ai chef să ieși până târziu, vei avea o mică plimbare la întoarcere din zonele cu baruri.

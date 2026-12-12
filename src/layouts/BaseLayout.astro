@@ -38,9 +38,12 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(image, Astro.site);
 const info = localeInfo[locale];
 
+// Lodging entity for every page. BedAndBreakfast is the closest schema.org type
+// for a pension; additionalType says it also behaves as a (small) hotel.
 const lodging = {
   '@context': 'https://schema.org',
   '@type': 'BedAndBreakfast',
+  additionalType: 'https://schema.org/LodgingBusiness',
   name: site.name,
   description: t.meta.siteDescription,
   url: new URL(localePath(locale, '/'), Astro.site).href,
@@ -53,8 +56,18 @@ const lodging = {
     streetAddress: '24 Sarolidi Str.',
     addressLocality: 'Agios Nikolaos',
     addressRegion: 'Crete',
+    postalCode: '72100',
     addressCountry: 'GR',
   },
+  geo: { '@type': 'GeoCoordinates', latitude: site.geo.lat, longitude: site.geo.lng },
+  hasMap: site.mapsUrl,
+  numberOfRooms: site.numberOfRooms,
+  checkinTime: site.checkinTime,
+  checkoutTime: site.checkoutTime,
+  priceRange: '€€',
+  currenciesAccepted: 'EUR',
+  paymentAccepted: 'Credit card, Debit card, Cash',
+  amenityFeature: site.amenities.map((name) => ({ '@type': 'LocationFeatureSpecification', name, value: true })),
   sameAs: [site.social.facebook, site.social.instagram],
 };
 ---
