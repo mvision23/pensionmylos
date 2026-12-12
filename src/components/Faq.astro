@@ -29,8 +29,8 @@ const faqSchema = {
   <h2 class="mylos-heading lg:sticky lg:top-28 lg:self-start" set:html={t.heading} />
   <div class="divide-y divide-stone border-y border-stone">
     {
-      t.items.map((item, i) => (
-        <details class="group py-5" open={i === 0}>
+      t.items.map((item) => (
+        <details class="group py-5">
           <summary class="flex cursor-pointer list-none items-baseline justify-between gap-6 text-lg font-medium marker:content-none">
             {item.q}
             <span class="shrink-0 text-2xl leading-none font-light text-mylos-700 transition-transform group-open:rotate-45" aria-hidden="true">+</span>
