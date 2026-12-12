@@ -19,7 +19,7 @@ export const site = {
     'Free Wi-Fi',
     'Refrigerator',
     'Flat-screen TV',
-    'Breakfast available on request',
+    'Breakfast arranged at a nearby beach restaurant',
     'Free parking nearby',
     'Beach nearby',
   ],
